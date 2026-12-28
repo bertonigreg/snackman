@@ -5,7 +5,7 @@ node_modules
 screenshots
 artifacts
 attachments
-assets
+/assets
 .node_modules.lock
 .env
 .env.*
